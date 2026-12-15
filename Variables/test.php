@@ -7,8 +7,9 @@
 //cinstant variable and scope 
 define("sName","GTA Vi");
 define("sAddress","Vice City");
-$x = "Vice City Lucia";
+$x = "Vice City";
 $y = 3;
+
 
 function f1(){
 global $x,$y;
