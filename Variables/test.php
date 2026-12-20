@@ -8,7 +8,6 @@
 define("sName","GTA Vi");
 define("sAddress","Vice City");
 $x = "Vice City";
-$y = 3;
 
 
 function f1(){
